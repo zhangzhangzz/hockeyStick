@@ -1,0 +1,13 @@
+<template>
+  <section class="app-card">
+    <slot />
+  </section>
+</template>
+
+<style scoped>
+.app-card {
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+</style>
